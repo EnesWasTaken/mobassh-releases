@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="MobaSSH 1.1: six languages, saved commands, sign-in without a password and alerts">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1524"/><stop offset="1" stop-color="#131b30"/></linearGradient>
+  <radialGradient id="gl" r=".5"><stop offset="0" stop-color="#3d8bfd" stop-opacity=".34"/><stop offset="1" stop-color="#3d8bfd" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ic" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5aa2ff"/><stop offset="1" stop-color="#1f5fe0"/></linearGradient>
+  <clipPath id="card"><rect width="1000" height="320" rx="16"/></clipPath>
+  <clipPath id="type"><rect class="typed" x="0" y="0" width="240" height="24"/></clipPath>
+</defs>
+<style>
+  text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+  .mono{font-family:'Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace}
+  .hi{opacity:0;animation:hi 12s infinite}
+  @keyframes hi{0%{opacity:0;transform:translateY(10px)}3%,14%{opacity:1;transform:none}17%,100%{opacity:0;transform:translateY(-10px)}}
+  .glow{animation:drift 14s ease-in-out infinite alternate}
+  @keyframes drift{to{transform:translateX(560px)}}
+  .in{animation:in .7s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes in{from{opacity:0;transform:translateX(50px)}}
+  .typed{animation:type 6s steps(23) infinite}
+  @keyframes type{0%{width:0}40%,100%{width:240px}}
+  .key{transform:translateX(168px);animation:key 6s ease-in-out infinite}
+  @keyframes key{0%,15%{transform:translateX(0)}55%,100%{transform:translateX(168px)}}
+  .ok{animation:ok 6s infinite}
+  @keyframes ok{0%,55%{opacity:0}62%,100%{opacity:1}}
+  .bar{transform-box:fill-box;transform-origin:left;animation:bar 6s ease-out infinite}
+  @keyframes bar{0%{transform:scaleX(.4)}45%,100%{transform:scaleX(1)}}
+  .ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+  @keyframes ping{from{opacity:.7}to{opacity:0;transform:scale(3)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.hi:first-of-type{opacity:1}}
+</style>
+<g clip-path="url(#card)"><rect width="1000" height="320" fill="url(#bg)"/><ellipse class="glow" cx="220" cy="60" rx="380" ry="240" fill="url(#gl)"/></g>
+<rect x=".5" y=".5" width="999" height="319" rx="16" fill="none" stroke="#fff" stroke-opacity=".1"/>
+
+<rect x="48" y="46" width="64" height="64" rx="16" fill="url(#ic)"/>
+<path d="M65 65l14 13-14 13" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="83" y="88" width="17" height="6" rx="3" fill="#fff"/>
+<text x="130" y="76" font-size="20" font-weight="700" fill="#e6edf3">MobaSSH</text>
+<text x="130" y="101" font-size="15" fill="#8fa3bf">Version 1.1.0</text>
+
+<g font-size="54" font-weight="800" letter-spacing="-1.2" fill="#fff">
+  <text class="hi" x="46" y="186">Hello.</text>
+  <text class="hi" style="animation-delay:2s" x="46" y="186">Merhaba.</text>
+  <text class="hi" style="animation-delay:4s" x="46" y="186">Hallo.</text>
+  <text class="hi" style="animation-delay:6s" x="46" y="186">Hola.</text>
+  <text class="hi" style="animation-delay:8s" x="46" y="186">Bonjour.</text>
+  <text class="hi" style="animation-delay:10s" x="46" y="186">Привет.</text>
+</g>
+<text x="48" y="228" font-size="18" fill="#c3cede">Now in six languages, with less typing,</text>
+<text x="48" y="254" font-size="18" fill="#c3cede">fewer passwords and no bad surprises.</text>
+
+<g class="in" style="animation-delay:.1s"><g transform="translate(560 34)">
+  <rect width="392" height="76" rx="12" fill="#1b2438" stroke="#fff" stroke-opacity=".1"/>
+  <text x="20" y="30" font-size="14" font-weight="600" fill="#e6edf3">Saved commands</text>
+  <g transform="translate(20 42)"><g clip-path="url(#type)"><text class="mono" y="16" font-size="14" fill="#7ee0a1">systemctl restart nginx</text></g></g>
+</g></g>
+<g class="in" style="animation-delay:.3s"><g transform="translate(560 122)">
+  <rect width="392" height="76" rx="12" fill="#1b2438" stroke="#fff" stroke-opacity=".1"/>
+  <text x="20" y="30" font-size="14" font-weight="600" fill="#e6edf3">Sign in without a password</text>
+  <path d="M28 54h168" stroke="#3d8bfd" stroke-opacity=".4" stroke-width="2"/>
+  <circle cx="28" cy="54" r="4" fill="#8fa3bf"/><circle cx="196" cy="54" r="4" fill="#8fa3bf"/>
+  <circle class="key" cx="28" cy="54" r="8" fill="#3d8bfd"/>
+  <text class="ok" x="222" y="59" font-size="14" fill="#7ee0a1">Signed in</text>
+</g></g>
+<g class="in" style="animation-delay:.5s"><g transform="translate(560 210)">
+  <rect width="392" height="76" rx="12" fill="#1b2438" stroke="#fff" stroke-opacity=".1"/>
+  <circle class="ping" cx="27" cy="26" r="5" fill="#f0616d"/><circle cx="27" cy="26" r="5" fill="#f0616d"/>
+  <text x="44" y="31" font-size="14" font-weight="600" fill="#e6edf3">db-01: disk is 93% full</text>
+  <rect x="20" y="50" width="352" height="8" rx="4" fill="#fff" fill-opacity=".1"/><rect class="bar" x="20" y="50" width="327" height="8" rx="4" fill="#f0616d"/>
+</g></g>
+</svg>

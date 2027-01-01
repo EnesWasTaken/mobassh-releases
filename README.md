@@ -40,12 +40,15 @@ Prefer no installer? **`mobassh.exe`** on the same page is the whole program in 
 
 ## What's new
 
-- **Christmas mode**, Santa, and winter clothes for every companion
-- **AI assistant** with a guided setup and a searchable list of each provider's models
-- **Companions** speak in an animated speech box, now with Miku and Teto on the team
-- **Discord status**, automatically shown when Discord is open (can be turned off in Settings)
-- **A tour** that takes you to your first server
-- **Steadier connections** and a Task Manager that reconnects and says what went wrong
+<p align="center"><a href="https://github.com/EnesWasTaken/mobassh-releases/releases/tag/v1.1.0"><img src="assets/whats-new-1.1.svg" width="100%" alt="MobaSSH 1.1: six languages, saved commands, sign-in without a password and alerts"></a></p>
+
+- **Six languages**: English, Türkçe, Deutsch, Español, Français and Русский
+- **Saved commands** with blanks to fill in, for one server or several
+- **Sign in without a password**: MobaSSH makes the SSH key and sets it up on your server
+- **Alerts** for a disk that fills up, a lost server and a long command that is done
+- **Automatic reconnect**, a rebuilt Task Manager, and a new look from the start page to the settings
+
+<p align="center"><img src="assets/tour.gif" width="80%" alt="The tour of MobaSSH 1.1 in six languages"></p>
 
 ## Features
 
@@ -59,7 +62,7 @@ Prefer no installer? **`mobassh.exe`** on the same page is the whole program in 
 | **Task Manager** | CPU, memory, disks and processes of a Linux server, with nothing to install on it |
 | **Docker** | Containers of the server you are connected to |
 | **Sessions** | Folders and search, with import from PuTTY and OpenSSH |
-| **Look** | 16 themes, your own colours, animated wallpapers, falling snow or petals |
+| **Look** | Light and dark themes, a theme per server, your own colours, animated wallpapers, falling snow or petals |
 
 <p align="center"><img src="assets/themes.gif" width="80%" alt="Six of the themes"></p>
 

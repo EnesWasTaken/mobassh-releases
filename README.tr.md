@@ -42,12 +42,15 @@ Uygulamanın arayüzü İngilizcedir. Asistan ise sorduğun dilde yanıt verir.
 
 ## Yenilikler
 
-- **Christmas modu**, Santa ve bütün karakterlere kışlık giysiler
-- **Yapay zekâ asistanı**: adım adım kurulum ve her sağlayıcının modelleri için aranabilir liste
-- **Karakterler** artık hareketli bir konuşma kutusuyla konuşuyor; Miku ve Teto da ekipte
-- **Discord durumu**, Discord açıkken otomatik görünür (Ayarlar'dan kapatılabilir)
-- **Tur**, seni ilk sunucuna kadar götürür
-- **Daha sağlam bağlantılar** ve kopunca yeniden bağlanan, hatayı söyleyen bir Görev Yöneticisi
+<p align="center"><a href="https://github.com/EnesWasTaken/mobassh-releases/releases/tag/v1.1.0"><img src="assets/whats-new-1.1.svg" width="100%" alt="MobaSSH 1.1: altı dil, kayıtlı komutlar, parolasız giriş ve uyarılar"></a></p>
+
+- **Altı dil**: English, Türkçe, Deutsch, Español, Français ve Русский
+- **Kayıtlı komutlar**: boşlukları doldur, tek sunucuda ya da birkaçında birden çalıştır
+- **Parolasız giriş**: MobaSSH, SSH anahtarını oluşturur ve sunucuna kurar
+- **Uyarılar**: disk dolunca, sunucu kopunca ya da uzun süren bir komut bitince haberin olur
+- **Otomatik yeniden bağlanma**, baştan yapılan Görev Yöneticisi, ana sayfadan ayarlara kadar yeni bir görünüm
+
+<p align="center"><img src="assets/tour.gif" width="80%" alt="Altı dilde MobaSSH 1.1 turu"></p>
 
 ## Özellikler
 
@@ -61,7 +64,7 @@ Uygulamanın arayüzü İngilizcedir. Asistan ise sorduğun dilde yanıt verir.
 | **Görev Yöneticisi** | Linux sunucunun işlemci, bellek, disk ve süreçleri; sunucuya bir şey kurmadan |
 | **Docker** | Bağlı olduğun sunucunun konteynerleri |
 | **Oturumlar** | Klasörler ve arama; PuTTY ve OpenSSH'tan içe aktarma |
-| **Görünüm** | 16 tema, kendi renklerin, hareketli duvar kâğıtları, yağan kar ya da yapraklar |
+| **Görünüm** | Açık ve koyu temalar, sunucuya özel tema, kendi renklerin, hareketli duvar kâğıtları, yağan kar ya da yapraklar |
 
 <p align="center"><img src="assets/themes.gif" width="80%" alt="Temalardan altısı"></p>
 
